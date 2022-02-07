@@ -9,4 +9,4 @@ The Blue Smoke **P**ortable **B**enchtop **P**owersupply is a miniatyrized verti
 The PBP is stil under develupment, but is soon ready for early alph testers. A webpage that will take orders is also under development. 
 
 ## About the development
-The PBP is developed at a small [istland](https://no.wikipedia.org/wiki/Hamn%C3%B8ya) in the northern parts of norway and production will also be done in norway. To read more about the development se the [log](Develpment-log).
+The PBP is developed at a small [istland](https://no.wikipedia.org/wiki/Hamn%C3%B8ya) in the northern parts of norway and production will also be done in norway. To read more about the development se the [log](Development-log).
