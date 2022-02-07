@@ -2,24 +2,29 @@ in this short manual how to use the blue smoke portable benctop powersupply (pbp
 
 terminals: 
 power terminals
-usb-c connector
-   for andvanced programming se [usb-uart interface page](/usbusb-uart_interface)
-buttons
-power button 
-set current button 
-set voltage button 
-encoder ratation 
-encoder pushbutton
-output enable button 
+* usb-c connector
+   > for andvanced programming se [usb-uart interface page](/usbusb-uart_interface)
 
-display elements
-battery power 
-vset
-voltmeter 
-iset 
-ampermeter
-watmeter
-outputstate
+***
+
+buttons
+* power button 
+* set current button 
+* set voltage button 
+* encoder ratation 
+* encoder pushbutton
+* output enable button 
+
+***
+
+* display elements
+* battery power 
+* vset
+* voltmeter 
+* iset 
+* ampermeter
+* watmeter
+* outputstate
 
 
  
