@@ -1,5 +1,7 @@
 in this short manual how to use the blue smoke portable benctop powersupply (pbp) will be described. 
 
+***
+
 terminals: 
 power terminals
 * usb-c connector
