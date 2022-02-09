@@ -1,4 +1,4 @@
-This is a compleat list of all the powersupplyes features. 
+This is a compleat list of all the powersupplyes features. This may change during development and in between diffrent versions of the PBP: 
 
 # Contorlls
 *on/off button 
