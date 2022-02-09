@@ -1,7 +1,7 @@
 This is a compleat list of all the powersupplyes features. This may change during development and in between diffrent versions of the PBP: 
 
 # Contorlls
-*on/off button 
+* on/off button 
 * controlling voltage and current with encoder and two buttons
 * programable with usb interface ([programing guide](Usb-serial-Interface))
 * Englich user interface 
