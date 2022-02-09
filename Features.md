@@ -21,7 +21,7 @@ This is a compleat list of all the powersupplyes features. This may change durin
 # Battery
 * chargable from standard 500mA usb port
 * accurate battary life/charging time estimator 
-* 
+* 7.5 Wh battery size
 
 # Enviremental
 10C to 40C ambient opperation temperature
