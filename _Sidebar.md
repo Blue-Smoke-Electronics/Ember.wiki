@@ -2,6 +2,7 @@
 * [Basic User Manual](Basic-User-Manual)
 * [Usb serial Interface](Usb-serial-Interface)
 * [Features](Features)
+* [What is a PBP](Home)
 
 # Develpers
 * [Development log](Development-log)
