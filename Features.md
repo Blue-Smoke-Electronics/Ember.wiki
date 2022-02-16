@@ -27,7 +27,7 @@ This is a compleat list of all the powersupplyes features. This may change durin
 10C to 40C ambient opperation temperature
 
 # connectors
-* 3.5" banana compatible wirebound conecctors with standard xx mm spacing
+* 3.5" banana compatible wirebound conecctors with standard 19.05 mm spacing
 * usb-C connector for charging and programming interface
 
 # Physical
