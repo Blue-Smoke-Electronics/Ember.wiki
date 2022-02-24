@@ -11,7 +11,7 @@ Using 4mm banana plugs is the easiest way to connect to this terminals, but you 
 * usb-c connector:
 With this connector you can charge your pbp. Connect with a usb cable to a charger or to your computer. The usb source need to be able to deliver 500mA witch should be almoust every usb powersource. The pbp can be used while chargning, and having it pluged in will increase battery life when the powerdraw it high. Se chargning symbol for more about charging.
    > for andvanced programming se [usb-uart interface page](/usbusb-uart_interface)
-https://github.com/Blue-Smoke-Electronics/PBP/blob/main/wiki/images/usbc_connection.jpg
+![](https://github.com/Blue-Smoke-Electronics/PBP/blob/main/wiki/images/usbc_connection.jpg)
 ***
 
 # buttons
