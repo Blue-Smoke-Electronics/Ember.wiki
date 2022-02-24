@@ -67,6 +67,7 @@ press the iset button again to stop adjusting iset, or just wait.
 for the voltage will in this application be limited when the current of reaches its limit, it only need to be large enoght that the diode starts conducting current. This will happen around 1.7V (for red leds), so the voltage can be set anyware above that. 
 press the voltage sett button and use the encoder to ajust Vset. 
 set Vset to 5V   
+<img src="https://github.com/Blue-Smoke-Electronics/PBP/blob/main/wiki/images/led_connected.jpg" width="200">
 Now everything is ready to tray turning on the led.
 press the output on/off button to enable the output with the settings we just set. 
 the led should turn on. 
