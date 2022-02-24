@@ -6,17 +6,19 @@ In this manual, how to use the blue smoke portable benctop powersupply (pbp) wil
 * power terminals
 There is two power terminals, one for the negative(black) supply and one for the positive(red). 
 Using 4mm banana plugs is the easiest way to connect to this terminals, but you can also screw down stripped wiers. 
-
+![](https://github.com/Blue-Smoke-Electronics/PBP/blob/main/wiki/images/banana_connected.jpg)
+![](https://github.com/Blue-Smoke-Electronics/PBP/blob/main/wiki/images/wires_connected.jpg)
 
 * usb-c connector:
 With this connector you can charge your pbp. Connect with a usb cable to a charger or to your computer. The usb source need to be able to deliver 500mA witch should be almoust every usb powersource. The pbp can be used while chargning, and having it pluged in will increase battery life when the powerdraw it high. Se chargning symbol for more about charging.
    > for andvanced programming se [usb-uart interface page](/usbusb-uart_interface)
-
+https://github.com/Blue-Smoke-Electronics/PBP/blob/main/wiki/images/usbc_connection.jpg
 ***
 
 # buttons
 * power button:
 press this button to turn on or off the pbp 
+https://github.com/Blue-Smoke-Electronics/PBP/blob/main/wiki/images/on_off_button.jpg
 * set current button: 
 press this button ones to go into current sett mode. In this mode the encoder can be used to ajust Iset value. press again or wait to exit current sett mode. 
 * set voltage button:
@@ -57,6 +59,7 @@ us the on/off switch to turn on the device.
 a logo vil appear on the screen, and after a few secound the device will be ready. 
 make sure the output is turned off, if not press the output switch so that it turns off. 
 use the screw therminals to fasthen the led to the output port. make sure the cathode(short legg) is connected to the negativ/black termanal and the anode(long leg) is connected to the positiv/red terminal. 
+![](https://github.com/Blue-Smoke-Electronics/PBP/blob/main/wiki/images/connecting_led.jpg)
 before we thun the output on we need to make shoure the voltage and current is set correctly. 
 the most importen setting for a LED is the current. 10 mA will make the led light up, and over 20 mA is to mutch and will damage the led.
 press the sett current button, and then use the encoder to adjust the iset value. Press the button to change witch digget you are adjusting. 
@@ -68,6 +71,7 @@ set Vset to 5V
 Now everything is ready to tray turning on the led.
 press the output on/off button to enable the output with the settings we just set. 
 the led should turn on. 
+https://github.com/Blue-Smoke-Electronics/PBP/blob/main/wiki/images/led%20on.jpg
 you should also se that the measured current is 10mA and the measured voltage is some where around 1.7V. 
 also notice that the expected battery life is reduced when power is used by the led.
 try to reduce the current troght the led down to 5mA, you should se that the led is dimmed 
