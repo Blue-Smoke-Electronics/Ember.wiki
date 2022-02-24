@@ -17,7 +17,7 @@ With this connector you can charge your pbp. Connect with a usb cable to a charg
 
 ***
 # buttons
-<img src="https://github.com/Blue-Smoke-Electronics/PBP/blob/main/wiki/images/front_knobs.jpg" width="200">
+<img src="https://github.com/Blue-Smoke-Electronics/PBP/blob/main/wiki/images/front_knobs.jpg" width="500">
 
 ### Power button:
 press this button to turn on or off the pbp 
@@ -41,7 +41,7 @@ This button enables/disables the output terminals. when the output is disabled, 
 
 
 # display elements
-<img src="https://github.com/Blue-Smoke-Electronics/PBP/blob/main/wiki/images/front_display.jpg" width="200">
+<img src="https://github.com/Blue-Smoke-Electronics/PBP/blob/main/wiki/images/front_display.jpg" width="500">
 ### battery power: 
 This show the current charge of the battery. The time value indicates estimated battery life left with current power draw. 
 A chrging symbol indicates that the power draw is less than the charging current, and when dis shows the time value indicates time to fully carged
