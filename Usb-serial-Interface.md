@@ -11,7 +11,8 @@ this page describes how to controlle the pbp via the usb connector and a serial 
 # comands
 Comands are activated with a new line "/n"
 if a invalid comand is detected a error message is reported back. "invalid comand: [comand]" 
-if invalid data is entered, send a new line to clear comand. 
+if invalid data is entered, send a new line to clear comand. symbols after a valid command is ignored.
+
 
 ## VSET
 VSET {value}
