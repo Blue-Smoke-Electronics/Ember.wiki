@@ -66,7 +66,8 @@ P=U*I this is just the current and voltage multiplyed to gether so that you don'
 indicates if the output is turned on or off. Press the output button to change this state. 
 
 
-### Eksample Turning on a led:   
+### Eksamples 
+## Turning on a led:   
 you will need: 
 * 1x [Light emmitting diode](https://www.digikey.no/no/products/detail/everlight-electronics-co-ltd/MV5064MP4B/2691249) 
 
