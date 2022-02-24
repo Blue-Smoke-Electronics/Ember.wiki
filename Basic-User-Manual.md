@@ -11,7 +11,7 @@ Using 4mm banana plugs is the easiest way to connect to this terminals, but you 
 * usb-c connector:
 With this connector you can charge your pbp. Connect with a usb cable to a charger or to your computer. The usb source need to be able to deliver 500mA witch should be almoust every usb powersource. The pbp can be used while chargning, and having it pluged in will increase battery life when the powerdraw it high. Se chargning symbol for more about charging.
    > for andvanced programming se [usb-uart interface page](/usbusb-uart_interface)
-![](https://github.com/Blue-Smoke-Electronics/PBP/blob/main/wiki/images/usbc_connection.jpg)
+<img src="https://github.com/Blue-Smoke-Electronics/PBP/blob/main/wiki/images/usbc_connection.jpg" width="200">
 ***
 
 # buttons
@@ -58,7 +58,7 @@ us the on/off switch to turn on the device.
 a logo vil appear on the screen, and after a few secound the device will be ready. 
 make sure the output is turned off, if not press the output switch so that it turns off. 
 use the screw therminals to fasthen the led to the output port. make sure the cathode(short legg) is connected to the negativ/black termanal and the anode(long leg) is connected to the positiv/red terminal. 
-![](https://github.com/Blue-Smoke-Electronics/PBP/blob/main/wiki/images/connecting_led.jpg)
+<img src="https://github.com/Blue-Smoke-Electronics/PBP/blob/main/wiki/images/connecting_led.jpg" width="200">
 before we thun the output on we need to make shoure the voltage and current is set correctly. 
 the most importen setting for a LED is the current. 10 mA will make the led light up, and over 20 mA is to mutch and will damage the led.
 press the sett current button, and then use the encoder to adjust the iset value. Press the button to change witch digget you are adjusting. 
