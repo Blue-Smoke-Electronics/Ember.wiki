@@ -5,17 +5,19 @@ In this manual, how to use the blue smoke portable benctop powersupply (pbp) wil
 # terminals: 
 ### power terminals:There is two power terminals, one for the negative(black) supply and one for the positive(red). 
 Using 4mm banana plugs is the easiest way to connect to this terminals, but you can also screw down stripped wiers. 
+
 <img src="https://github.com/Blue-Smoke-Electronics/PBP/blob/main/wiki/images/banana_connected.jpg" width="200">
 <img src="https://github.com/Blue-Smoke-Electronics/PBP/blob/main/wiki/images/wires_connected.jpg" width="200">
 
 ### usb-c connector:
 With this connector you can charge your pbp. Connect with a usb cable to a charger or to your computer. The usb source need to be able to deliver 500mA witch should be almoust every usb powersource. The pbp can be used while chargning, and having it pluged in will increase battery life when the powerdraw it high. Se chargning symbol for more about charging. For andvanced programming se [usb-uart interface page](/usbusb-uart_interface)
+
 <img src="https://github.com/Blue-Smoke-Electronics/PBP/blob/main/wiki/images/usbc_connection.jpg" width="200">
 
 
 ***
 # buttons
-<img src="https://github.com/Blue-Smoke-Electronics/PBP/blob/main/wiki/images/front.jpg" width="200">
+<img src="https://github.com/Blue-Smoke-Electronics/PBP/blob/main/wiki/images/front_knobs.jpg" width="200">
 ### Power button:
 press this button to turn on or off the pbp 
 <img src="https://github.com/Blue-Smoke-Electronics/PBP/blob/main/wiki/images/on_off_button.jpg" width="200">
@@ -32,6 +34,7 @@ This button enables/disables the output terminals. when the output is disabled, 
 
 
 # display elements
+<img src="https://github.com/Blue-Smoke-Electronics/PBP/blob/main/wiki/images/front_display.jpg" width="200">
 ### battery power: 
 This show the current charge of the battery. The time value indicates estimated battery life left with current power draw. 
 A chrging symbol indicates that the power draw is less than the charging current, and when dis shows the time value indicates time to fully carged
