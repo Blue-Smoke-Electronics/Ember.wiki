@@ -9,10 +9,14 @@ this page describes how to controlle the pbp via the usb connector and a serial 
 * Flow control: XON/XOFF
 
 # comands
-add a table off all comands and description 
+Comands are activated with a new line "/n"
+if a invalid comand is detected a error message is reported back. "invalid comand: [comand]" 
+if invalid data is entered, send a new line to clear comand. 
+
 ## VSET
 VSET {value}
 setting the vset to value 
+returning: "seting max Voltage"
 
 example: 
 VSET 3.3 -> setting vset to 3.3 Volt
@@ -20,12 +24,15 @@ VSET 3.3 -> setting vset to 3.3 Volt
 ## ISET
 ISET {value}
 setting the iset to value 
+returning: "seting max Current"
 
 example: 
 ISET 100 -> setting vset to 100 mA
 
 ## ON
 turning powersupply output on
+returning: "Turning on Powersupply"
 
 ## OFF
 turning powersupply output off
+returning: "Turning off Powersupply"
