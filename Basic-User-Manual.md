@@ -18,17 +18,24 @@ With this connector you can charge your pbp. Connect with a usb cable to a charg
 ***
 # buttons
 <img src="https://github.com/Blue-Smoke-Electronics/PBP/blob/main/wiki/images/front_knobs.jpg" width="200">
+
 ### Power button:
 press this button to turn on or off the pbp 
+
 <img src="https://github.com/Blue-Smoke-Electronics/PBP/blob/main/wiki/images/on_off_button.jpg" width="200">
+
 ### set current button: 
 press this button ones to go into current sett mode. In this mode the encoder can be used to ajust Iset value. press again or wait to exit current sett mode. 
+
 ### set voltage button:
 press this button ones to go into voltage sett mode. In this mode the encoder can be used to ajust Vset value. press again or wait to exit voltage sett mode.
+
 ### encoder ratation:  
 when in current or volttage set mode, rotate left or right to adjust the value.
+
 ### encoder pushbutton:
 when in current or volttage set mode, press the encoder to adjust the resolution for the encoder rotation. 
+
 ### output enable button:
 This button enables/disables the output terminals. when the output is disabled, 0V will apllay on the output terminal. When enabled, ouput voltage/current will be applyed acording to iset and vset. 
 
