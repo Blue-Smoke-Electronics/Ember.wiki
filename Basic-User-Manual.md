@@ -15,9 +15,10 @@ With this connector you can charge your pbp. Connect with a usb cable to a charg
 
 ***
 # buttons
+<img src="https://github.com/Blue-Smoke-Electronics/PBP/blob/main/wiki/images/front.jpg" width="200">
 ### Power button:
 press this button to turn on or off the pbp 
-https://github.com/Blue-Smoke-Electronics/PBP/blob/main/wiki/images/on_off_button.jpg
+<img src="https://github.com/Blue-Smoke-Electronics/PBP/blob/main/wiki/images/on_off_button.jpg" width="200">
 ### set current button: 
 press this button ones to go into current sett mode. In this mode the encoder can be used to ajust Iset value. press again or wait to exit current sett mode. 
 ### set voltage button:
