@@ -1,2 +1,5 @@
+# 24/2/22 rev 5 sendt to production 
+gerber files for the pcb is sendt to production. I am trying out jlcpcb.com (not pcbway.com) this time. The webpage and prices and capabilityes seems better so far. Time will show how the quality of the pcb are when the arrive. On this new vertion of the pcb the battery system is redesigned, now I am using 6 small batteryes in series in setead of one large one. This eliminates the need for a boost konverter(whitch is gone) and only a buck converter is needed. New battery setup needs a new charger setup, and to not have to deal with battery ballancing i have 6 separate chargers. The on/off circutri is also updated. in stead of just a switch a pushbutton and some transistors is used. this allows for a chrging symbol to show on the display when charging and the device is off, and also to automaticly power off when battery levels get low.  
+
 # 7/2/22 Going public
 To day I have started to create a public repotory and wiki to share this project with anyone that may be intrested. The site is still just a skelleton, but atleast it is online 
