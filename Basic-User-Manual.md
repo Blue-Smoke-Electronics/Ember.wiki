@@ -70,7 +70,7 @@ set Vset to 5V
 Now everything is ready to tray turning on the led.
 press the output on/off button to enable the output with the settings we just set. 
 the led should turn on. 
-https://github.com/Blue-Smoke-Electronics/PBP/blob/main/wiki/images/led%20on.jpg
+<img src="https://github.com/Blue-Smoke-Electronics/PBP/blob/main/wiki/images/led%20on.jpg" width = "200">
 you should also se that the measured current is 10mA and the measured voltage is some where around 1.7V. 
 also notice that the expected battery life is reduced when power is used by the led.
 try to reduce the current troght the led down to 5mA, you should se that the led is dimmed 
