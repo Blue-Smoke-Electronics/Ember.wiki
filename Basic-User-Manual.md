@@ -6,7 +6,7 @@ In this manual, how to use the blue smoke portable benctop powersupply (pbp) wil
 * power terminals
 There is two power terminals, one for the negative(black) supply and one for the positive(red). 
 Using 4mm banana plugs is the easiest way to connect to this terminals, but you can also screw down stripped wiers. 
-![](https://github.com/Blue-Smoke-Electronics/PBP/blob/main/wiki/images/banana_connected.jpg =100x) ![](https://github.com/Blue-Smoke-Electronics/PBP/blob/main/wiki/images/wires_connected.jpg =100x)
+![](./wiki/images/banana_connected.jpg) ![](https://github.com/Blue-Smoke-Electronics/PBP/blob/main/wiki/images/wires_connected.jpg)
 
 * usb-c connector:
 With this connector you can charge your pbp. Connect with a usb cable to a charger or to your computer. The usb source need to be able to deliver 500mA witch should be almoust every usb powersource. The pbp can be used while chargning, and having it pluged in will increase battery life when the powerdraw it high. Se chargning symbol for more about charging.
