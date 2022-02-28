@@ -1,8 +1,8 @@
 
-#You will need: 
+# You will need: 
 * 1x [Light emmitting diode](https://www.digikey.no/no/products/detail/everlight-electronics-co-ltd/MV5064MP4B/2691249) 
 
-
+# How to:
 1. Us the on/off switch to turn on the device.
 a logo vil appear on the screen, and after a few secound the device will be ready.
  
