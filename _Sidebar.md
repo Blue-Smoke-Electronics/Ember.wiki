@@ -4,7 +4,7 @@
 * [Features](Features)
 * [What is a PBP](Home)
 ## Examples
-* [Lighting up a LED](wiki/Example:-Lighting-up-a-LED)
+* [Lighting up a LED](Example:-Lighting-up-a-LED)
 * [Messuring resistor value](wiki/Example:-Meassuring-resistor-value)
 * [Charging a 12V car battery](wiki/Example:-Charging-12V-car-battery)
 * [Charging lipo battery](wiki/Example:-Charging-lipo-battery)
