@@ -4,7 +4,7 @@
 * [Features](Features)
 * [What is a PBP](Home)
 ## Examples
-* [test](Lighting up a LED)
+* [Lighting up a LED](Example:-Lighting-up-a-LED)
 
 
 
