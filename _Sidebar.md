@@ -8,6 +8,9 @@
 * [Messuring resistor value](wiki/Example:-Meassuring-resistor-value)
 * [Charging a 12V car battery](wiki/Example:-Charging-12V-car-battery)
 * [Charging lipo battery](wiki/Example:-Charging-lipo-battery)
+* [Electrolysis water to hydrogen and oxygen](wiki/Example:-Electrolysis-water-to-hydrogen-and-oxygen)
+* [Starting a fire](wiki/Example:-Starting-A-fire)
+* [](wiki/Example:-)
 
 
 
