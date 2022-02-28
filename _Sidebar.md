@@ -3,6 +3,8 @@
 * [Usb serial Interface](Usb-serial-Interface)
 * [Features](Features)
 * [What is a PBP](Home)
+## Examples
+* [Example: Lighting up a LED](Lighting up a LED)
 
 # Develpers
 * [Development log](Development-log)
