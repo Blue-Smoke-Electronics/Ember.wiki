@@ -1,5 +1,5 @@
-## Turning on a led:   
-You will need: 
+# Example: Lighting up a LED
+## You will need: 
 * 1x [Light emmitting diode](https://www.digikey.no/no/products/detail/everlight-electronics-co-ltd/MV5064MP4B/2691249) 
 
 1. Us the on/off switch to turn on the device.
