@@ -1,0 +1,1 @@
+Needless to say, do not do this innside! And do thing thought everything that can go wrong befor you start automating your fireplace. 
