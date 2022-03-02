@@ -42,9 +42,9 @@ turning powersupply output off
 
 returning: "Turning off Powersupply"
 
-## VGET
+## IGET
 IGET
-setting the iset to value 
+reading Current messurment
 
 returning: "[value]" unit is mA 
 
@@ -52,10 +52,19 @@ example:
 IGET  -> "100" 
 
 ## VGET
-ISET {value}
-setting the iset to value 
+VGET
+Reading voltage messurment 
 
 returning: "[value]" unit is volt
 
 example: 
-IGET -> "100"
+VGET -> "3.3"
+
+## BATGET
+BATGET
+Reading battery level
+
+returning: "[value]" unit is % 
+
+example: 
+BATGET -> "75"
