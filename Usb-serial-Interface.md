@@ -41,3 +41,21 @@ returning: "Turning on Powersupply"
 turning powersupply output off
 
 returning: "Turning off Powersupply"
+
+## VGET
+IGET
+setting the iset to value 
+
+returning: "[value]" unit is mA 
+
+example: 
+IGET  -> "100" 
+
+## VGET
+ISET {value}
+setting the iset to value 
+
+returning: "[value]" unit is volt
+
+example: 
+IGET -> "100"
