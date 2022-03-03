@@ -4,12 +4,12 @@
 * [Features](Features)
 * [What is a PBP](Home)
 ## Examples
-* [Lighting up a LED](wiki/Example:-Lighting-up-a-LED)
-* [Messuring resistor value](wiki/Example:-Meassuring-resistor-value)
-* [Charging a 12V car battery](wiki/Example:-Charging-12V-car-battery)
-* [Charging lipo battery](wiki/Example:-Charging-lipo-battery)
-* [Electrolysis water to hydrogen and oxygen](wiki/Example:-Electrolysis-water-to-hydrogen-and-oxygen)
-* [Starting a fire](wiki/Example:-Starting-A-fire)
+* [Lighting up a LED](Example:-Lighting-up-a-LED)
+* [Messuring resistor value](Example:-Meassuring-resistor-value)
+* [Charging a 12V car battery](Example:-Charging-12V-car-battery)
+* [Charging lipo battery](Example:-Charging-lipo-battery)
+* [Electrolysis water to hydrogen and oxygen](Example:-Electrolysis-water-to-hydrogen-and-oxygen)
+* [Starting a fire](Example:-Starting-A-fire)
 * [](wiki/Example:-)
 
 
