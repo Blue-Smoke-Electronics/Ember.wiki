@@ -1,4 +1,6 @@
 
+[![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/-I7zlc1oH9E/0.jpg)](https://www.youtube.com/watch?v=-I7zlc1oH9E)
+
 # You will need: 
 * 1x [Light emmitting diode](https://www.digikey.no/no/products/detail/everlight-electronics-co-ltd/MV5064MP4B/2691249) 
 
