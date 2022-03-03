@@ -10,7 +10,7 @@ This is a compleat list of all the powersupplyes features. This may change durin
 # Powersupply
 * 2.5W contiunus power draw
 * 12W max power draw (15 min)
-* 0 - 12 Volt adjustable output
+* 0 - 15 Volt adjustable output
 * min 50 mV output accuracy 
 * 0-1 Ampere adjustable current limit 
 * min 5 mA current accuracy 
