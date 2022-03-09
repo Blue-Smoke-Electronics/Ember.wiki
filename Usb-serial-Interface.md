@@ -2,7 +2,7 @@ this page describes how to controlle the pbp via the usb connector and a serial 
 
 # how to connect to the serial port
 ## connection settings
-* Baud rate: 9600 
+* Baud rate: 9600, 14400, 19200, 38400, 57600, 115200, 128000 and 256000 
 * data bits: 8
 * stop bits: 1
 * parity: None
