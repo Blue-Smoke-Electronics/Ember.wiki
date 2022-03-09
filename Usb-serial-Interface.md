@@ -69,3 +69,6 @@ returning: "[value]" unit is %
 
 example: 
 BATGET -> "75"
+
+# Tips
+* when using lots of iset and vset from a script, remember to read reply or your computers inputbuffer will fill up and comunication will fail 
