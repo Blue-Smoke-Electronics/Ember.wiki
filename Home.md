@@ -8,7 +8,7 @@ The Blue Smoke **P**ortable **B**enchtop **P**owersupply is a miniatyrized verti
 ![img](https://github.com/Blue-Smoke-Electronics/PBP/blob/main/wiki/images/rev4_assembled.jpg)
 
 ## Where can I get one?
-The PBP is still under develupment, but is soon ready for early alph testers. A webpage that will take orders is also under development. 
+The PBP is still under develupment, but is soon ready for early alph testers. [This webpage](https://bluesmokeelectronics.no/WhereToBy.html) will give more information at a later time. 
 
 ## About the development
 The PBP is developed at a small [istland](https://no.wikipedia.org/wiki/Hamn%C3%B8ya) in the northern parts of norway and production will also be done in norway. To read more about the development se the [log](Development-log).
