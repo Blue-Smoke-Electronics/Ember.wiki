@@ -6,3 +6,6 @@ https://shawnhymel.com/2096/how-to-set-up-raspberry-pi-pico-c-c-toolchain-on-win
 
 then do this: 
 https://www.digikey.no/en/maker/projects/raspberry-pi-pico-and-rp2040-cc-part-1-blink-and-vs-code/7102fb8bca95452e9df6150f39ae8422
+
+settup debuger:
+https://www.digikey.no/en/maker/projects/raspberry-pi-pico-and-rp2040-cc-part-2-debugging-with-vs-code/470abc7efb07432b82c95f6f67f184c0
