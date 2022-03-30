@@ -2,3 +2,5 @@ This guide will discribe how to setup the toolchain for programming the pbp with
 
 do this first: 
 https://shawnhymel.com/2096/how-to-set-up-raspberry-pi-pico-c-c-toolchain-on-windows-with-vs-code/
+    problems with installing mingw: https://stackoverflow.com/questions/46455927/mingw-w64-installer-the-file-has-been-downloaded-incorrectly
+
