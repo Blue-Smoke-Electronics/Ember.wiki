@@ -15,6 +15,9 @@ With this connector you can charge your pbp. Connect with a usb cable to a charg
 
 <img src="https://github.com/Blue-Smoke-Electronics/PBP/blob/main/wiki/images/usbc_connection.jpg" width="200">
 
+If you for do want to have the device isolated from usb you can use a usb isolator device. This is nessesary if you connect multiple powersupplies in series, or for any other reason want the 0V level of the powersupply to be diffrent form the usb charger's 0V. It may also be a good idea if you are powering a device that you do not trust to not send out dagnures voltage spikes that may pass trough the powersuppyl and into your expensive computer.
+I can recommend this usb-isolator: https://www.seeedstudio.com/USB-Isolator-p-4098.html
+ 
 
 ***
 # Buttons
