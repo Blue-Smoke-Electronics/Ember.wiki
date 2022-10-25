@@ -17,12 +17,12 @@ To connect your pc to the power supply I use a raspberry pi pico with the picopr
 This is what you will need to do to turn a Pico into a programmer for the pbp.
 
 You will need:
-1 [raspberry pi pico](https://www.digikey.no/en/products/detail/raspberry-pi/SC0915/13624793)
-1/2 [Cable 10-PIN 2X5 SOCKET-SOCKET 1.27MM](https://www.digikey.no/en/products/detail/adafruit-industries-llc/1675/6827142)
-1 small cable tie
-30 cm electricians tape 
-soldering iron 
-wire cutters
+- 1 [raspberry pi pico](https://www.digikey.no/en/products/detail/raspberry-pi/SC0915/13624793)
+- 1/2 [Cable 10-PIN 2X5 SOCKET-SOCKET 1.27MM](https://www.digikey.no/en/products/detail/adafruit-industries-llc/1675/6827142)
+- 1 small cable tie
+- 30 cm electricians tape 
+- soldering iron 
+- wire cutters
  
 ## Connect cables 
 Use the wire cutter to cut free the ends of the wire, and strip the ends.
