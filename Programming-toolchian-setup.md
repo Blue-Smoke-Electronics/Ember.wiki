@@ -40,7 +40,7 @@ Use a soldering iron to fasten the wires.
 then, use a cable tie to fasten the hole wire to the Pico pcb so that it can't be pulled lose. 
 last tape over the wires to give them some protection.
 
-# Upload software
+## Upload software
 We then need the Picoprobe software on the Pico bord. 
 Download the firmware from [here](https://datasheets.raspberrypi.com/soft/picoprobe.uf2)
 Next press and hold the bootsel button on the Pico while connecting it with a usb cable to your computer.
