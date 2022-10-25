@@ -1,13 +1,13 @@
 This guide will discribe how to setup the toolchain for programming the pbp with your own firmware. **BE AWARE, THIS MAY DAMAGE YOUR DEVICE!!!**
 
-do this first: 
+Do this first: 
 https://shawnhymel.com/2096/how-to-set-up-raspberry-pi-pico-c-c-toolchain-on-windows-with-vs-code/
     problems with installing mingw: https://stackoverflow.com/questions/46455927/mingw-w64-installer-the-file-has-been-downloaded-incorrectly
 
-then do this: 
+Then do this: 
 https://www.digikey.no/en/maker/projects/raspberry-pi-pico-and-rp2040-cc-part-1-blink-and-vs-code/7102fb8bca95452e9df6150f39ae8422
 
-settup debuger:
+Settup debuger:
 https://www.digikey.no/en/maker/projects/raspberry-pi-pico-and-rp2040-cc-part-2-debugging-with-vs-code/470abc7efb07432b82c95f6f67f184c0
 
 
@@ -24,7 +24,7 @@ You will need:
 soldering iron 
 wire cutters
  
-## connect cables 
+## Connect cables 
 Use the wire cutter to cut free the ends of the wire, and strip the ends.
 connect the first wire, the red one to gnd.
 skip the second.
@@ -40,7 +40,7 @@ Use a soldering iron to fasten the wires.
 then, use a cable tie to fasten the hole wire to the Pico pcb so that it can't be pulled lose. 
 last tape over the wires to give them some protection.
 
-# upload software
+# Upload software
 We then need the Picoprobe software on the Pico bord. 
 Download the firmware from [here](https://datasheets.raspberrypi.com/soft/picoprobe.uf2)
 Next press and hold the bootsel button on the Pico while connecting it with a usb cable to your computer.
