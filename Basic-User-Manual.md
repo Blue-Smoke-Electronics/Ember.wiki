@@ -7,11 +7,8 @@ In this manual, how to use the blue smoke portable benctop powersupply (pbp) wil
 There is two power terminals, one for the negative(black) supply and one for the positive(red). 
 Using 4mm banana plugs is the easiest way to connect to this terminals, but you can also screw down stripped wiers. 
 
-<img src="https://github.com/Blue-Smoke-Electronics/PBP/blob/main/wiki/images/banana_connected.jpg" width="200">
-![banana_connected](https://user-images.githubusercontent.com/16391237/198215184-bc66f2f2-835d-4280-a1d4-25e9de8de068.jpg | width="200")
-
-<img src="https://github.com/Blue-Smoke-Electronics/PBP/blob/main/wiki/images/wires_connected.jpg" width="200">
-![wires_connected](src="https://user-images.githubusercontent.com/16391237/198215225-efec2eac-a4c0-40d1-a701-546bb295bda7.jpg" width="200")
+![banana_connected](https://user-images.githubusercontent.com/16391237/198215184-bc66f2f2-835d-4280-a1d4-25e9de8de068.jpg)
+![wires_connected](src="https://user-images.githubusercontent.com/16391237/198215225-efec2eac-a4c0-40d1-a701-546bb295bda7.jpg")
 
 ### Usb-c connector:
 With this connector you can charge your pbp. Connect with a usb cable to a charger or to your computer. The usb source need to be able to deliver 500mA witch should be almoust every usb powersource. The pbp can be used while chargning, and having it pluged in will increase battery life when the powerdraw it high. Se chargning symbol for more about charging. For andvanced programming se [usb-uart interface page](/usbusb-uart_interface)
