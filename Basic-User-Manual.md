@@ -13,7 +13,7 @@ Using 4mm banana plugs is the easiest way to connect to this terminals, but you 
 ### Usb-c connector:
 With this connector you can charge your pbp. Connect with a usb cable to a charger or to your computer. The usb source need to be able to deliver 500mA witch should be almoust every usb powersource. The pbp can be used while chargning, and having it pluged in will increase battery life when the powerdraw it high. Se chargning symbol for more about charging. For andvanced programming se [usb-uart interface page](/usbusb-uart_interface)
 
-<img src="https://github.com/Blue-Smoke-Electronics/PBP/blob/main/wiki/images/usbc_connection.jpg" width="200">
+<img src="https://user-images.githubusercontent.com/16391237/198218258-df14e488-d397-4ad7-8379-cf371fb40830.jpg" width="200">
 
 If you for do want to have the device isolated from usb you can use a usb isolator device. This is nessesary if you connect multiple powersupplies in series, or for any other reason want the 0V level of the powersupply to be diffrent form the usb charger's 0V. It may also be a good idea if you are powering a device that you do not trust to not send out dagnures voltage spikes that may pass trough the powersuppyl and into your expensive computer.
 I can recommend this usb-isolator: https://www.seeedstudio.com/USB-Isolator-p-4098.html
