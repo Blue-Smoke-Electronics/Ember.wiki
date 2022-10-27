@@ -8,7 +8,7 @@ There is two power terminals, one for the negative(black) supply and one for the
 Using 4mm banana plugs is the easiest way to connect to this terminals, but you can also screw down stripped wiers. 
 
 <img src="https://github.com/Blue-Smoke-Electronics/PBP/blob/main/wiki/images/banana_connected.jpg" width="200">
-![banana_connected](https://user-images.githubusercontent.com/16391237/198215184-bc66f2f2-835d-4280-a1d4-25e9de8de068.jpg width="200")
+![banana_connected](https://user-images.githubusercontent.com/16391237/198215184-bc66f2f2-835d-4280-a1d4-25e9de8de068.jpg | width="200")
 
 <img src="https://github.com/Blue-Smoke-Electronics/PBP/blob/main/wiki/images/wires_connected.jpg" width="200">
 ![wires_connected](src="https://user-images.githubusercontent.com/16391237/198215225-efec2eac-a4c0-40d1-a701-546bb295bda7.jpg" width="200")
