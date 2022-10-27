@@ -21,12 +21,12 @@ I can recommend this usb-isolator: https://www.seeedstudio.com/USB-Isolator-p-40
 
 ***
 # Buttons
-<img src="https://github.com/Blue-Smoke-Electronics/PBP/blob/main/wiki/images/front_knobs.jpg" width="500">
+<img src="https://user-images.githubusercontent.com/16391237/198218402-f8bfec00-39e8-47fc-a03e-890600238203.jpg" width="500">
 
 ### Power button:
 Press this button to turn on or off the pbp 
 
-<img src="https://github.com/Blue-Smoke-Electronics/PBP/blob/main/wiki/images/on_off_button.jpg" width="200">
+<img src="https://user-images.githubusercontent.com/16391237/198218442-eb489b28-8a65-4114-a6bf-ad8a74c763c9.jpg" width="200">
 
 ### Set current(Iset) button: 
 Press this button ones to go into current sett mode. In this mode the encoder can be used to ajust Iset value. Press again or wait to exit current sett mode. 
@@ -45,7 +45,8 @@ This button enables/disables the output terminals. When the output is disabled, 
 
 
 # Display elements
-<img src="https://github.com/Blue-Smoke-Electronics/PBP/blob/main/wiki/images/front_display.jpg" width="500">
+<img src="https://user-images.githubusercontent.com/16391237/198218827-271fa827-7142-4154-bc1d-f082f5475c3a.jpg" width="500">
+
 ### Battery power: 
 This show the current charge of the battery. The time value indicates estimated battery life left with current power draw. 
 A chrging symbol indicates that the power draw is less than the charging current, and when dis shows the time value indicates time to fully carged
@@ -81,7 +82,7 @@ a logo vil appear on the screen, and after a few secound the device will be read
 2. Make sure the output is turned off, if not press the output switch so that it turns off. 
 
 3. Use the screw therminals to fasthen the led to the output port. make sure the cathode(short legg) is connected to the negativ/black termanal and the anode(long leg) is connected to the positiv/red terminal. 
-<img src="https://github.com/Blue-Smoke-Electronics/PBP/blob/main/wiki/images/connecting_led.jpg" width="200">
+<img src="https://user-images.githubusercontent.com/16391237/198219029-9db7d605-9c65-4f10-b122-b317b608121a.jpg" width="200">
 
 4. Before we turning the output on we need to make shoure the voltage and current is set correctly. 
 the most importen setting for a LED is the current. 10 mA will make the led light up, and over 20 mA is to mutch and will damage the led.
@@ -96,7 +97,7 @@ press the voltage sett button and use the encoder to ajust Vset.
 
 Set Vset to 5V   
 
-<img src="https://github.com/Blue-Smoke-Electronics/PBP/blob/main/wiki/images/led_connected.jpg" width="200">
+<img src="https://user-images.githubusercontent.com/16391237/198219029-9db7d605-9c65-4f10-b122-b317b608121a.jpg" width="200">
 
 Now everything is ready to tray turning on the led.
 
@@ -105,7 +106,7 @@ Press the output on/off button to enable the output with the settings we just se
 
 The led should turn on. 
 
-<img src="https://github.com/Blue-Smoke-Electronics/PBP/blob/main/wiki/images/led%20on.jpg" width = "200">
+<img src="https://user-images.githubusercontent.com/16391237/198219282-354c7ea3-f28b-4012-b84e-94e37356c8f0.jpg" width = "200">
 
 You should also se that the measured current is 10mA and the measured voltage is some where around 1.7V. 
 
