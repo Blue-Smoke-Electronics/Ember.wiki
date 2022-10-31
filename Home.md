@@ -8,7 +8,7 @@ The Blue Smoke **P**ortable **B**enchtop **P**owersupply is a miniatyrized verti
 ![rev8_assembled](https://user-images.githubusercontent.com/16391237/198215038-2b7205aa-0158-4604-a272-f5927e2d1e27.jpg)
 
 ## Where can I get one?
-The PBP is still under develupment, but is soon ready for early alph testers. [This webpage](https://bluesmokeelectronics.no/WhereToBy.html) will give more information at a later time. 
+Visit my [Tindie store](https://www.tindie.com/products/simenhs/ember-a-portable-benchtop-powersupply/). 
 
 ## About the development
 The PBP is developed at a small [istland](https://no.wikipedia.org/wiki/Hamn%C3%B8ya) in the northern parts of norway and production will also be done in norway. To read more about the development se the [log](Development-log).
