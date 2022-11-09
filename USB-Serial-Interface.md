@@ -1,6 +1,6 @@
 this page describes how to controlle the pbp via the usb connector and a serial terminal. 
 
-# how to connect to the serial port
+# How to connect to the serial port
 ## connection settings
 The serial connection is emulated over usb, so this setting should not matter, but you could setup your serial terminal like this. 
 * Baud rate: 115200
