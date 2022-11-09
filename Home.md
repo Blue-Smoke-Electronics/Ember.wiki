@@ -5,7 +5,7 @@ If you just got a Blue smoke Portable benchtop powersupply (pbp) take a look at 
 # What is the PBP?
 The Blue Smoke **P**ortable **B**enchtop **P**owersupply is a miniatyrized vertion of a tradisional benchtop powersupply. It is battery powered, and therfor fully portable. It ideal for users that do deveopment and testing out in the field, or user with limitet space on bench. If you have ever worked at the livingroom table with a laptop on some small electronics project? If so, wouldt it be grate to not have to carry over your big powersupply and have to deal with extention cords? 
 
-![rev8_assembled](https://user-images.githubusercontent.com/16391237/198215038-2b7205aa-0158-4604-a272-f5927e2d1e27.jpg)
+![P1000201](https://user-images.githubusercontent.com/16391237/200829009-a514d3b1-3072-44a5-802d-0f7f0f539257.JPG)
 
 ## Where can I get one?
 Visit my [Tindie store](https://www.tindie.com/products/simenhs/ember-a-portable-benchtop-powersupply/). 
