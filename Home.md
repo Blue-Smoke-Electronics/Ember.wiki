@@ -1,6 +1,6 @@
 Welcome to Ember, a Portable "Bench" Power supply's wiki!
 
-If you just got an Ember take a look at the [User manual](Basic-User-Manual). Advanced user may also be interested in the a guide on how to use the USB-serial interface](USB-serial-Interface) for programing the power supply with a computer.  
+If you just got an Ember take a look at the [User manual](Basic-User-Manual). Advanced user may also be interested in the a guide on how to use the USB-serial interface](USB-Serial-Interface) for programing the power supply with a computer.  
 
 # What is Ember?
 The Blue Smoke's Ember is a miniatyrized vertion of a tradisional benchtop powersupply. It is battery powered, and therfor fully portable. It ideal for users that do deveopment and testing out in the field, or user with limitet space on bench. If you have ever worked at the livingroom table with a laptop on some small electronics project? If so, wouldt it be grate to not have to carry over your big powersupply and have to deal with extention cords? 
