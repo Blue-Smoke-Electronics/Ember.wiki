@@ -43,8 +43,10 @@ When a charger is connected a lightning bolt appears. If a green arrow shows, th
 
 Charger not connected, 12 hours of battery life left.  
 <img src="https://user-images.githubusercontent.com/16391237/201110440-8481be86-0f2b-4bb6-8bab-67d80a81822f.png" width="100"/>
+
 Charger connected, 1 hour until battery is fully charged. 
 <img src="https://user-images.githubusercontent.com/16391237/201110455-f095e6df-c098-4248-bc10-3fb2939728cf.jpg" width="100"/>
+
 Charger connected, 32 min until battery is empty. 
 <img src="https://user-images.githubusercontent.com/16391237/201110472-492847b7-cdda-4fde-807c-8852c520ef72.jpg" width="100"/>
 
