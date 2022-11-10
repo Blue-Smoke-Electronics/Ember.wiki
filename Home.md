@@ -1,5 +1,3 @@
-Welcome to Ember, a Portable "Bench" Power supply's wiki!
-
 If you just got an Ember take a look at the [User manual](Basic-User-Manual).
 
 # What is Ember?
