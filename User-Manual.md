@@ -19,24 +19,19 @@ The negative terminal and GND in the USB connector is connected together. Usuall
 <img src="https://user-images.githubusercontent.com/16391237/201093352-43b41300-e393-4845-bb46-7e657b38047c.JPG" width="500">
 
 ### Power button:
-Press this button to turn on or off the pbp 
+Press this button to turn on or off the pbp.
 
-<img src="https://user-images.githubusercontent.com/16391237/198218442-eb489b28-8a65-4114-a6bf-ad8a74c763c9.jpg" width="200">
+If the device freezes you can hold this down 10 seconds for a hardware reset (same as screwing it open and plugging the battery in and out).
+Battery charging state estimation will not be accurate before the device is fully charged after a hardware reset.   
 
-### Set current(Iset) button: 
-Press this button ones to go into current sett mode. In this mode the encoder can be used to ajust Iset value. Press again or wait to exit current sett mode. 
+### Set Voltage encoder: 
+Turn to increase or decrease target voltage. Press it to change which digit to adjust.   
 
-### Set voltage(Vset) button:
-Press this button ones to go into voltage sett mode. In this mode the encoder can be used to ajust Vset value. Press again or wait to exit voltage sett mode.
+### Set Current encoder: 
+Turn to increase or decrease target Current limit. Press it to change which digit to adjust.   
 
-### Encoder ratation:  
-When in current or volttage set mode, rotate left or right to adjust the value.
-
-### Encoder pushbutton:
-when in current or volttage set mode, press the encoder to adjust the resolution for the encoder rotation. 
-
-### Output enable button:
-This button enables/disables the output terminals. When the output is disabled, 0V will apllay on the output terminal. When enabled, ouput voltage/current will be applyed acording to iset and vset. 
+### Output on/off button:
+This button enables/disables the output terminals. When the output is disabled, 0V will be applied on the output terminal. When enabled, output voltage/current will be applied according to target voltage and current limits. 
 
 
 ## Display elements
