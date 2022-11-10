@@ -42,31 +42,44 @@ This show the current charge of the battery. The time value indicates estimated 
 When a charger is connected a lightning bolt appears. If a green arrow shows, the charging value is greater than power draw and the pattery is being charged. The time now indicates time until battery is fully charged. If a red arrow shows, the power draw is greater than the charging and battery is being depleted. The timer shows the time until battery is empty. 
 
 Charger not connected, 12 hours of battery life left.  
+
 <img src="https://user-images.githubusercontent.com/16391237/201110440-8481be86-0f2b-4bb6-8bab-67d80a81822f.png" width="100"/>
 
 Charger connected, 1 hour until battery is fully charged. 
+
 <img src="https://user-images.githubusercontent.com/16391237/201110455-f095e6df-c098-4248-bc10-3fb2939728cf.jpg" width="100"/>
 
 Charger connected, 32 min until battery is empty. 
+
 <img src="https://user-images.githubusercontent.com/16391237/201110472-492847b7-cdda-4fde-807c-8852c520ef72.jpg" width="100"/>
 
-### Vset:
-This value is the dessiered ouput voltage. If not the current draw is higher than the current limit, the ouput voltage will be this value. 
+## voltage target
+This value is the desired output voltage. If the current draw is lower than the current limit, the output voltage will be this value. 
 
-### Voltmeter: 
-This is the acutal messured voltage accross the output port. 
+## Measured voltage: 
+This is the actual measured voltage across the output port. 
 
-### Iset: 
+## Target current: 
 Setting the current limit. If the current output is higher than this value the voltage will drop until the current is equal to this value. 
 
-### Ampermeter
-This shows the actual messured current at the output 
+## Measured Current
+This is the actual measured current across the output port. 
 
-### Watmeter:
-P=U*I This is just the current and voltage multiplyed to gether so that you don't have to. 
 
-### Outputstate:
+
+## Output on/off:
 Indicates if the output is turned on or off. Press the output button to change this state. 
+
+output is no:
+
+<img src="https://user-images.githubusercontent.com/16391237/201112939-44fcb580-3ee1-45af-b00e-ae1abe6c4ef5.png" width="100"/>
+
+output is off:
+
+<img src="https://user-images.githubusercontent.com/16391237/201112955-ea2153d1-c6c5-4e5b-97dc-943e5a0e48bf.jpg" width="100"/>
+
+
+
 
 
 ### Eksamples 
