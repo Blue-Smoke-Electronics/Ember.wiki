@@ -1,59 +1,52 @@
-this page describes how to controlle the pbp via the usb connector and a serial terminal. 
+This page describes how to control Ember via the usb connector and a serial terminal. 
 
 # How to connect to the serial port
-## connection settings
-The serial connection is emulated over usb, so this setting should not matter, but you could setup your serial terminal like this. 
+## Connection settings
 * Baud rate: 115200
 * data bits: 8
 * stop bits: 1
 * parity: None
 * Flow control: XON/XOFF
 
-# comands
-Comands are activated with a new line "/n"
-if a invalid comand is detected a error message is reported back. "invalid comand: [comand]" 
-if invalid data is entered, send a new line to clear comand. symbols after a valid command is ignored.
+## Terminal software
+I am using [putty](https://www.putty.org/) and here is a [guide](https://www.youtube.com/watch?v=-BzbcDQ0FBI) on how to use it.
 
+# Commands
+Commands are activated with a new line "/n"
+if a invalid command is detected an error message is reported back: "invalid command: [command]". Symbols after a valid command is ignored.
+
+## HELP 
+Returns a list of all commands. 
 
 ## VSET
 VSET {value}
-setting the vset to value 
+Setting target voltage to value. 
 
-returning: "seting max Voltage"
+returning: "Setting max voltage"
 
 example: 
-VSET 3.3 -> setting vset to 3.3 Volt
+VSET 3.3 -> Setting target voltage to to 3.3 Volt
 
 ## ISET
 ISET {value}
-setting the iset to value 
+Setting the target current to value 
 
-returning: "seting max Current"
+returning: "Setting max Current"
 
 example: 
-ISET 100 -> setting vset to 100 mA
+ISET 100 -> Setting target current to 100 mA
 
 ## ON
-turning powersupply output on
+turning power supply output on
 
-returning: "Turning on Powersupply"
+returning: "Turning on Power supply"
 
 ## OFF
-turning powersupply output off
+Turning power supply output off
 
-returning: "Turning off Powersupply"
-
-## IGET
-IGET
-reading Current messurment
-
-returning: "[value]" unit is mA 
-
-example: 
-IGET  -> "100" 
+returning: "Turning off Power supply"
 
 ## VGET
-VGET
 Reading voltage messurment 
 
 returning: "[value]" unit is volt
@@ -61,8 +54,23 @@ returning: "[value]" unit is volt
 example: 
 VGET -> "3.3"
 
+## IGET
+reading Current measurement
+
+returning: "[value]" unit is mA 
+
+example: 
+IGET  -> "100" 
+
+## VGET
+Reading voltage measurement 
+
+returning: "[value]" unit is volt
+
+example: 
+VGET -> "3.3"
+
 ## BATGET
-BATGET
 Reading battery level
 
 returning: "[value]" unit is % 
