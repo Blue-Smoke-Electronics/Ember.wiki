@@ -78,6 +78,13 @@ output is off:
 
 <img src="https://user-images.githubusercontent.com/16391237/201112955-ea2153d1-c6c5-4e5b-97dc-943e5a0e48bf.jpg" width="100"/>
 
+## Warning symbols
+<img src="https://user-images.githubusercontent.com/16391237/201115882-28e643b6-252f-4fdf-b82b-e7abd4719c17.png" width="100"/>
+The device is to hot. The output is automatically disabled. 
+
+<img src="https://user-images.githubusercontent.com/16391237/201116277-acc865e5-4536-41d1-b500-9d91ddf4bda5.png" width="100"/>
+The battery is empty, please charge. If the device is left on is this mode for to long, the device will not power on until charged. Leaving the device uncharged for to long my damage the battery. 
+
 
 # Road ahead
 If you want to test out the power supply to get use to it, try following some of the example projects on this wiki. for example, try [Lighting up a LED](Example-Lighting-up-a-LED).  
