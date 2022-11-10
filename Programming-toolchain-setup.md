@@ -1,5 +1,20 @@
 This guide will discribe how to setup the toolchain for programming the pbp with your own firmware. **BE AWARE, THIS MAY DAMAGE YOUR DEVICE!!!**
 
+# Flashing via the usb connector
+1. Power off the device
+2. Press and hold down the Output on/off button (The one in the front).
+3. Connect the USB port of the device to your computer. 
+4. Relas the button.
+5. A flash drive should show up on your computer as connected. 
+6. In the flash drive there should be two files, one that is linking to raspberry pie's web site and a text file with info no the current bootloader. Ignore the files.
+7. Next you need a .u2f File whit the firmware on. Follow the link below to see how to compile your own, or use a precompiled one from [here](https://github.com/Blue-Smoke-Electronics/Ember/tree/main/powersupply_firmware/firmware_compiled).
+8. Copy the .u2f file into the flash drive. 
+9. When copying is finnish the flash drive should disconnect. 
+10. Unplug the USB cable. 
+11. Press the start button. 
+  
+
+
 Do this first: 
 https://shawnhymel.com/2096/how-to-set-up-raspberry-pi-pico-c-c-toolchain-on-windows-with-vs-code/
     problems with installing mingw: https://stackoverflow.com/questions/46455927/mingw-w64-installer-the-file-has-been-downloaded-incorrectly
