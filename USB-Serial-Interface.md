@@ -79,5 +79,5 @@ example:
 BATGET -> "75"
 
 # Tips
-* when using lots of iset and vset from a script, remember to read reply or your computers inputbuffer will fill up and comunication will fail 
-* if connecting via C# add port.RtsEnable = true; port.DtrEnable = true; 
+* When using lots of iset and vset from a script, remember to read reply or your computers inputbuffer will fill up and communication will fail. 
+* If connecting via C# add port.RtsEnable = true; port.DtrEnable = true; 
