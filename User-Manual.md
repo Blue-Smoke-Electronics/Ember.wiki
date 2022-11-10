@@ -16,7 +16,7 @@ The negative terminal and GND in the USB connector is connected together. Usuall
 
 ***
 ## Buttons
-<img src="https://user-images.githubusercontent.com/16391237/198218402-f8bfec00-39e8-47fc-a03e-890600238203.jpg" width="500">
+<img src="https://user-images.githubusercontent.com/16391237/201093352-43b41300-e393-4845-bb46-7e657b38047c.JPG" width="500">
 
 ### Power button:
 Press this button to turn on or off the pbp 
