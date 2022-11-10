@@ -40,14 +40,13 @@ This button enables/disables the output terminals. When the output is disabled, 
 ## Battery power: 
 This show the current charge of the battery. The time value indicates estimated battery life left with current power draw. 
 When a charger is connected a lightning bolt appears. If a green arrow shows, the charging value is greater than power draw and the pattery is being charged. The time now indicates time until battery is fully charged. If a red arrow shows, the power draw is greater than the charging and battery is being depleted. The timer shows the time until battery is empty. 
-![battery_not_charging](https://user-images.githubusercontent.com/16391237/201110440-8481be86-0f2b-4bb6-8bab-67d80a81822f.png)
-Charger not connected, 12 hours of battery life left.  
-![battery_not_charging](https://user-images.githubusercontent.com/16391237/201110440-8481be86-0f2b-4bb6-8bab-67d80a81822f.png)
-Charger connected, 1 hour until battery is fully charged. 
-![PXL_20221110_133443342](https://user-images.githubusercontent.com/16391237/201110455-f095e6df-c098-4248-bc10-3fb2939728cf.jpg)
-Charger connected, 32 min until battery is empty. 
-![PXL_20221110_133540807](https://user-images.githubusercontent.com/16391237/201110472-492847b7-cdda-4fde-807c-8852c520ef72.jpg)
 
+Charger not connected, 12 hours of battery life left.  
+<img src="https://user-images.githubusercontent.com/16391237/201110440-8481be86-0f2b-4bb6-8bab-67d80a81822f.png" width="100"/>
+Charger connected, 1 hour until battery is fully charged. 
+<img src="https://user-images.githubusercontent.com/16391237/201110455-f095e6df-c098-4248-bc10-3fb2939728cf.jpg" width="100"/>
+Charger connected, 32 min until battery is empty. 
+<img src="https://user-images.githubusercontent.com/16391237/201110472-492847b7-cdda-4fde-807c-8852c520ef72.jpg" width="100"/>
 
 ### Vset:
 This value is the dessiered ouput voltage. If not the current draw is higher than the current limit, the ouput voltage will be this value. 
