@@ -15,31 +15,38 @@ With this connector you can charge the device. Connect to an USB port on a charg
 The negative terminal and GND in the USB connector is connected together. Usually, this is not a problem, but if you connect multiple power supplies in series, or for any other reason want the 0V level of the power supply to be different from the usb chargers 0V, it can be. The easiest solution is to disconnect the USB cable when you have problems with multiple ground voltage levels. Another solution is to use a usb isolator device. I use [this one](https://www.seeedstudio.com/USB-Isolator-p-4098.html). Also, it you have the power supply plugged in to a expensive computer and are using the power supply to power a project that may create voltage spikes I would recommend using a usb isolator to protect your pc.  
 
 ***
-## Buttons
+# Buttons
 <img src="https://user-images.githubusercontent.com/16391237/201093352-43b41300-e393-4845-bb46-7e657b38047c.JPG" width="500">
 
-### Power button:
+## Power button:
 Press this button to turn on or off the device.
 
 If the device freezes you can hold this down 10 seconds for a hardware reset (same as screwing it open and plugging the battery in and out).
 Battery charging state estimation will not be accurate before the device is fully charged after a hardware reset.   
 
-### Set Voltage encoder: 
+## Set Voltage encoder: 
 Turn to increase or decrease target voltage. Press it to change which digit to adjust.   
 
-### Set Current encoder: 
+## Set Current encoder: 
 Turn to increase or decrease target Current limit. Press it to change which digit to adjust.   
 
-### Output on/off button:
+## Output on/off button:
 This button enables/disables the output terminals. When the output is disabled, 0V will be applied on the output terminal. When enabled, output voltage/current will be applied according to target voltage and current limits. 
 
 
-## Display elements
-<img src="https://user-images.githubusercontent.com/16391237/198218827-271fa827-7142-4154-bc1d-f082f5475c3a.jpg" width="500">
+# Display elements
+<img src="https://user-images.githubusercontent.com/16391237/201108279-77c56a13-48aa-4770-96f8-4fa3c6ee23a8.jpg" width="500">
 
-### Battery power: 
+## Battery power: 
 This show the current charge of the battery. The time value indicates estimated battery life left with current power draw. 
-A chrging symbol indicates that the power draw is less than the charging current, and when dis shows the time value indicates time to fully carged
+When a charger is connected a lightning bolt appears. If a green arrow shows, the charging value is greater than power draw and the pattery is being charged. The time now indicates time until battery is fully charged. If a red arrow shows, the power draw is greater than the charging and battery is being depleted. The timer shows the time until battery is empty. 
+![battery_not_charging](https://user-images.githubusercontent.com/16391237/201110440-8481be86-0f2b-4bb6-8bab-67d80a81822f.png)
+Charger not connected, 12 hours of battery life left.  
+![battery_not_charging](https://user-images.githubusercontent.com/16391237/201110440-8481be86-0f2b-4bb6-8bab-67d80a81822f.png)
+Charger connected, 1 hour until battery is fully charged. 
+![PXL_20221110_133443342](https://user-images.githubusercontent.com/16391237/201110455-f095e6df-c098-4248-bc10-3fb2939728cf.jpg)
+Charger connected, 32 min until battery is empty. 
+![PXL_20221110_133540807](https://user-images.githubusercontent.com/16391237/201110472-492847b7-cdda-4fde-807c-8852c520ef72.jpg)
 
 
 ### Vset:
