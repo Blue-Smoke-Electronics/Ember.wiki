@@ -1,5 +1,5 @@
 # Users
-* [Basic User Manual](Basic-User-Manual)
+* [User Manual](User-Manual)
 * [Usb serial Interface](Usb-serial-Interface)
 * [Features](Features)
 * [What is a PBP](Home)
