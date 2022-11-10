@@ -1,19 +1,18 @@
-## Terminals: 
-### Power binding posts:
+# Terminals: 
+## Power binding posts:
 There is two power terminals, one for the negative(black) supply and one for the positive(red). 
 Using 4mm banana plugs is the easiest way to connect to this terminals, but you can also screw down stripped wires. 
 
 <img src="https://user-images.githubusercontent.com/16391237/198215184-bc66f2f2-835d-4280-a1d4-25e9de8de068.jpg" width="200"/>
 <img src="https://user-images.githubusercontent.com/16391237/198215225-efec2eac-a4c0-40d1-a701-546bb295bda7.jpg" width="200"/>
 
-### USB-C connector:
+## USB-C connector:
 With this connector you can charge the device. Connect to an USB port on a charger unit or on your computer. The USB charger need to be able to deliver 500mA, which should be almost every usb powersource out there. The Ember can be used while charging. The power draw from the supply can be higher than the charging current, and in that case, the battery life will be extended by having the charger connected. See section about "Chargning symbol" for more about charging. The usb port can also be used to control the unit via a USB-serial interface. For more about that see [usb-uart interface page](/usbusb-uart_interface). In addition the usb port can be used to upload firmware to internal microcontroller, more about that in [Programming Toolchain setup](/Programming-toolchain-setup). 
 
 <img src="https://user-images.githubusercontent.com/16391237/198218258-df14e488-d397-4ad7-8379-cf371fb40830.jpg" width="200">
 
-If you for do want to have the device isolated from usb you can use a usb isolator device. This is nessesary if you connect multiple powersupplies in series, or for any other reason want the 0V level of the powersupply to be diffrent form the usb charger's 0V. It may also be a good idea if you are powering a device that you do not trust to not send out dagnures voltage spikes that may pass trough the powersuppyl and into your expensive computer.
-I can recommend this usb-isolator: https://www.seeedstudio.com/USB-Isolator-p-4098.html
- 
+### Isolation
+The negative terminal and GND in the USB connector is connected together. Usually, this is not a problem, but if you connect multiple power supplies in series, or for any other reason want the 0V level of the power supply to be different from the usb chargers 0V, it can be. The easiest solution is to disconnect the USB cable when you have problems with multiple ground voltage levels. Another solution is to use a usb isolator device. I use [this one](https://www.seeedstudio.com/USB-Isolator-p-4098.html). Also, it you have the power supply plugged in to a expensive computer and are using the power supply to power a project that may create voltage spikes I would recommend using a usb isolator to protect your pc.  
 
 ***
 ## Buttons
