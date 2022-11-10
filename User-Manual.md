@@ -79,6 +79,9 @@ output is off:
 <img src="https://user-images.githubusercontent.com/16391237/201112955-ea2153d1-c6c5-4e5b-97dc-943e5a0e48bf.jpg" width="100"/>
 
 
+# Road ahead
+If you want to test out the power supply to get use to it, try following some of the example projects on this wiki. for example, try [Lighting up a LED](Example-Lighting-up-a-LED).  
+
 
 
 
