@@ -1,13 +1,15 @@
-# Terminals: 
-### Power terminals:
+#Ember User manual
+
+## Terminals: 
+### Power binding posts:
 There is two power terminals, one for the negative(black) supply and one for the positive(red). 
 Using 4mm banana plugs is the easiest way to connect to this terminals, but you can also screw down stripped wires. 
 
 <img src="https://user-images.githubusercontent.com/16391237/198215184-bc66f2f2-835d-4280-a1d4-25e9de8de068.jpg" width="200"/>
 <img src="https://user-images.githubusercontent.com/16391237/198215225-efec2eac-a4c0-40d1-a701-546bb295bda7.jpg" width="200"/>
 
-### Usb-c connector:
-With this connector you can charge your pbp. Connect with a usb cable to a charger or to your computer. The usb source need to be able to deliver 500mA witch should be almoust every usb powersource. The pbp can be used while chargning, and having it pluged in will increase battery life when the powerdraw it high. Se chargning symbol for more about charging. For andvanced programming se [usb-uart interface page](/usbusb-uart_interface)
+### USB-C connector:
+With this connector you can charge the device. Connect with a usb cable to a charger or to your computer. The usb source need to be able to deliver 500mA witch should be almoust every usb powersource. The pbp can be used while chargning, and having it pluged in will increase battery life when the powerdraw it high. Se chargning symbol for more about charging. For andvanced programming se [usb-uart interface page](/usbusb-uart_interface)
 
 <img src="https://user-images.githubusercontent.com/16391237/198218258-df14e488-d397-4ad7-8379-cf371fb40830.jpg" width="200">
 
@@ -16,7 +18,7 @@ I can recommend this usb-isolator: https://www.seeedstudio.com/USB-Isolator-p-40
  
 
 ***
-# Buttons
+## Buttons
 <img src="https://user-images.githubusercontent.com/16391237/198218402-f8bfec00-39e8-47fc-a03e-890600238203.jpg" width="500">
 
 ### Power button:
@@ -40,7 +42,7 @@ when in current or volttage set mode, press the encoder to adjust the resolution
 This button enables/disables the output terminals. When the output is disabled, 0V will apllay on the output terminal. When enabled, ouput voltage/current will be applyed acording to iset and vset. 
 
 
-# Display elements
+## Display elements
 <img src="https://user-images.githubusercontent.com/16391237/198218827-271fa827-7142-4154-bc1d-f082f5475c3a.jpg" width="500">
 
 ### Battery power: 
