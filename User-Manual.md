@@ -19,7 +19,7 @@ The negative terminal and GND in the USB connector is connected together. Usuall
 <img src="https://user-images.githubusercontent.com/16391237/201093352-43b41300-e393-4845-bb46-7e657b38047c.JPG" width="500">
 
 ### Power button:
-Press this button to turn on or off the pbp.
+Press this button to turn on or off the device.
 
 If the device freezes you can hold this down 10 seconds for a hardware reset (same as screwing it open and plugging the battery in and out).
 Battery charging state estimation will not be accurate before the device is fully charged after a hardware reset.   
