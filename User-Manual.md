@@ -1,5 +1,3 @@
-# Ember User manual
-
 ## Terminals: 
 ### Power binding posts:
 There is two power terminals, one for the negative(black) supply and one for the positive(red). 
@@ -9,7 +7,7 @@ Using 4mm banana plugs is the easiest way to connect to this terminals, but you 
 <img src="https://user-images.githubusercontent.com/16391237/198215225-efec2eac-a4c0-40d1-a701-546bb295bda7.jpg" width="200"/>
 
 ### USB-C connector:
-With this connector you can charge the device. Connect with a usb cable to a charger or to your computer. The usb source need to be able to deliver 500mA witch should be almoust every usb powersource. The pbp can be used while chargning, and having it pluged in will increase battery life when the powerdraw it high. Se chargning symbol for more about charging. For andvanced programming se [usb-uart interface page](/usbusb-uart_interface)
+With this connector you can charge the device. Connect to an USB port on a charger unit or on your computer. The USB charger need to be able to deliver 500mA, which should be almost every usb powersource out there. The Ember can be used while charging. The power draw from the supply can be higher than the charging current, and in that case, the battery life will be extended by having the charger connected. See section about "Chargning symbol" for more about charging. The usb port can also be used to control the unit via a USB-serial interface. For more about that see [usb-uart interface page](/usbusb-uart_interface). In addition the usb port can be used to upload firmware to internal microcontroller, more about that in [uploading firmware](/). 
 
 <img src="https://user-images.githubusercontent.com/16391237/198218258-df14e488-d397-4ad7-8379-cf371fb40830.jpg" width="200">
 
