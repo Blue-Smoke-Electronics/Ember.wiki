@@ -1,11 +1,7 @@
-In this manual, how to use the blue smoke portable benctop powersupply (pbp) will be described. 
-
-***
-
 # Terminals: 
 ### Power terminals:
 There is two power terminals, one for the negative(black) supply and one for the positive(red). 
-Using 4mm banana plugs is the easiest way to connect to this terminals, but you can also screw down stripped wiers. 
+Using 4mm banana plugs is the easiest way to connect to this terminals, but you can also screw down stripped wires. 
 
 <img src="https://user-images.githubusercontent.com/16391237/198215184-bc66f2f2-835d-4280-a1d4-25e9de8de068.jpg" width="200"/>
 <img src="https://user-images.githubusercontent.com/16391237/198215225-efec2eac-a4c0-40d1-a701-546bb295bda7.jpg" width="200"/>
