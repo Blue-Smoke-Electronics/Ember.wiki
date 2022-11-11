@@ -25,15 +25,15 @@ This is a complete list of all the powersupplyes features. This may change durin
 
 # Connectors
 * 3.5" banana compatible wirebound connectors with standard 19.05 mm spacing
-* usb-C connector for charging and programming interface
-* programming header for de
+* USB-C connector for charging and programming interface
+* Programming header for debugging
 
 # Physical
-* 3d printed PLA enclousure
+* 3d printed PLA enclosure
 * 3d printed PLA knobs
-* weight 300g 
-* width 120mm
-* lenght 70mm
-* depth 25 mm (excluding connectors and encoder)
-* depth 35 mm (including connectors and encoder) 
+* Weight 150g 
+* Width 85mm
+* Length 70mm
+* Depth 25 mm (excluding connectors and encoder)
+* Depth 40 mm (including connectors and encoder) 
  
