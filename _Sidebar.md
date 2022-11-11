@@ -19,7 +19,7 @@
 # Develpers
 * [Development log](Development-log)
 * [Production of Printed circout board](Production-of-Printed-circout-board)
-* [Programming toolchian setup](Programming-toolchian-setup)
+* [Programming toolchain setup](Programming-toolchain-setup)
 
 ## Examples
 * [Blinking LED with python](wiki/Example:-Blinking-LED-with-python)
