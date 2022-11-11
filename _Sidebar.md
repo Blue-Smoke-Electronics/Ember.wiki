@@ -2,7 +2,7 @@
 * [User Manual](User-Manual)
 * [Usb serial Interface](Usb-serial-Interface)
 * [Features](Features)
-* [What is a PBP](Home)
+* [Home](Home)
 ## Examples
 * [Lighting up a LED](Example-Lighting-up-a-LED)
 * [Messuring resistor value](Example-Meassuring-resistor-value)
