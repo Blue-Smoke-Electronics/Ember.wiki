@@ -16,6 +16,7 @@ This guide will discribe how to setup the toolchain for programming the pbp with
 # Opening the enclosure 
 There is 4 screw in the pack of the power supply, deep down in the small holes. you can use a [Torx T4 screwdriver](https://www.digikey.no/en/products/detail/wiha/26704/510535) to open them. When the screws are out, the back cover should come off and the programming header should be accessible. To remove the PCB from the front cover you also have to remove the plastic knobs from the encoders. This can be done by prying with a flathead screwdriver or some other piece of something flat. Then there is a nut at the base of the encoder stem that need to be loosened with a 10mm wrench. When the nuts are off, the pcb should be loose.    
 
+
 # Guide for setting up toolchain.
 Do this first: 
 https://shawnhymel.com/2096/how-to-set-up-raspberry-pi-pico-c-c-toolchain-on-windows-with-vs-code/
