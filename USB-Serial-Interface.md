@@ -70,13 +70,21 @@ returning: "[value]" unit is volt
 example: 
 VGET -> "3.3"
 
-## BATGET
-Reading battery level
+## BATGETP
+Reading battery level, output on percentage
 
 returning: "[value]" unit is % 
 
 example: 
-BATGET -> "75"
+BATGETP -> "75.217657"
+
+## BATGETV
+Reading battery level, output in voltage
+
+returning: "[value]" unit is volt
+
+example: 
+BATGETV -> "4.028320"
 
 # Tips
 * When using lots of iset and vset from a script, remember to read reply or your computers inputbuffer will fill up and communication will fail. 
