@@ -14,7 +14,7 @@ This guide will discribe how to setup the toolchain for programming the pbp with
 11. Press the start button. 
   
 # Opening the enclosure 
-There is 4 screw in the pack of the power supply, deep down in the small holes. you can use a 1.5mm hex screwdriver ( rev<=8 Torx T4) to open them. When the screws are out, the back cover should come off and the programming header should be accessible. To remove the PCB from the front cover you also have to remove the plastic knobs from the encoders. This can be done by prying with a flathead screwdriver or some other piece of something flat. Then there is a nut at the base of the encoder stem that need to be loosened with a 10mm wrench. When the nuts are off, the pcb should be loose.    
+There is 4 screw in the pack of the power supply, deep down in the small holes. you can use a 1.5mm hex screwdriver (Torx T4 for the earliest models) to open them. When the screws are out, the back cover should come off and the programming header should be accessible. To remove the PCB from the front cover you also have to remove the plastic knobs from the encoders. This can be done by prying with a flathead screwdriver or some other piece of something flat. Then there is a nut at the base of the encoder stem that need to be loosened with a 10mm wrench. When the nuts are off, the pcb should be loose.    
 
 
 # Guide for setting up toolchain.
