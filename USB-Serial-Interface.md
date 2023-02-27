@@ -86,6 +86,14 @@ returning: "[value]" unit is volt
 example: 
 BATGETV -> "4.028320"
 
+## TEMPGET
+Reading temperature. The temperature is measured inside the RP2040 MCU. 
+
+returning: "[value]" unit is Celsius
+
+example: 
+BATGETV -> "43.055138"
+
 # Tips
 * When using lots of iset and vset from a script, remember to read reply or your computers inputbuffer will fill up and communication will fail. 
 * If connecting via C# add port.RtsEnable = true; port.DtrEnable = true; 
