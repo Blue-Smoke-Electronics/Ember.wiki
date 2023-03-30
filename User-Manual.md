@@ -1,5 +1,4 @@
-![https://www.youtube.com/watch?v=u6bkM1FQHos&t=1s](https://www.youtube.com/watch?v=u6bkM1FQHos&t=1s)
-
+<iframe width="560" height="315" src="https://www.youtube.com/watch?v=u6bkM1FQHos&t=1s" frameborder="0" allowfullscreen></iframe>
 
 
 # Terminals: 
