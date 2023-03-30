@@ -1,4 +1,4 @@
-[![Watch the video](https://i.imgur.com/vKb2F1B.png)](https://www.youtube.com/watch?v=u6bkM1FQHos)
+[![Watch the video](https://i3.ytimg.com/vi/u6bkM1FQHos/maxresdefault.jpg)](https://www.youtube.com/watch?v=u6bkM1FQHos)
 
 
 # Terminals: 
