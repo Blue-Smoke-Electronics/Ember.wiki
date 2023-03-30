@@ -1,3 +1,7 @@
+![https://www.youtube.com/watch?v=u6bkM1FQHos&t=1s](https://www.youtube.com/watch?v=u6bkM1FQHos&t=1s)
+
+
+
 # Terminals: 
 ## Power binding posts:
 There is two power terminals, one for the negative(black) supply and one for the positive(red). 
