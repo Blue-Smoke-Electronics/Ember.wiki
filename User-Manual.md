@@ -1,5 +1,5 @@
 [![Watch the video](https://i3.ytimg.com/vi/u6bkM1FQHos/maxresdefault.jpg)](https://www.youtube.com/watch?v=u6bkM1FQHos)
-Take a look at this video
+Take a look at this [video](https://www.youtube.com/watch?v=u6bkM1FQHos)
 
 # Terminals: 
 ## Power binding posts:
