@@ -1,6 +1,16 @@
 [![Watch the video](https://i3.ytimg.com/vi/u6bkM1FQHos/maxresdefault.jpg)](https://www.youtube.com/watch?v=u6bkM1FQHos)
 Take a look at this [video](https://www.youtube.com/watch?v=u6bkM1FQHos)
 
+<iframe
+    width="640"
+    height="480"
+    src="https://www.youtube.com/embed/UmX4kyB2wfg"
+    frameborder="0"
+    allow="autoplay; encrypted-media"
+    allowfullscreen
+>
+</iframe>
+
 # Terminals: 
 ## Power binding posts:
 There is two power terminals, one for the negative(black) supply and one for the positive(red). 
