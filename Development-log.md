@@ -1,4 +1,4 @@
-30/3/23 New battery
+# 30/3/23 New battery
 I have redesigned the power supply so that it uses 18650 li-ion batteries. 18650 batteries is a common type of battery, and is much easier to source that the old lipo battery. It is also mounted in a battery holder, so that it can be replaced easily if the battery degrades with use and age. just keep in mind that a high current rated battery (30A+) is needed. The power supply do draw 30A, but i found that the internal resistance of lower rated batteries gets to high resulting in the a voltage level out of the battery of less than 2.5V which in turn is the minimum for the internal boost converter. the 18650 battery also has almost twice the amount of stored energy. An other change is larger screws with hex heads and encoders with smaller shafts. To fit the new battery the power supply body is 2 mm thicker, but the shorte encoder shafts allows knobs that is 4 mm shorter, making the power supply in total 2 mm thinner. I've also got some nice new packaging that.    
 
 # 25/10/22 Rev 8 online
