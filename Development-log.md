@@ -1,4 +1,4 @@
-# 7/7/23
+# 7/7/23 New log
 Development log moved to [Hackaday.io](https://hackaday.io/project/191681-ember)
 
 # 30/3/23 New battery
